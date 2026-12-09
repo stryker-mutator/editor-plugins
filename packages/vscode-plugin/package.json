@@ -137,7 +137,7 @@
     "@vscode/vsce": "3.9.2",
     "chai": "6.2.2",
     "chai-as-promised": "8.0.2",
-    "glob": "13.0.6",
+    "glob": "14.0.6",
     "json-rpc-2.0": "1.8.0",
     "mutation-server-protocol": "workspace:*",
     "ovsx": "1.1.1",
