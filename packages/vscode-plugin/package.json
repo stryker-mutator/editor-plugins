@@ -140,7 +140,7 @@
     "glob": "13.0.6",
     "json-rpc-2.0": "1.8.1",
     "mutation-server-protocol": "workspace:*",
-    "ovsx": "1.1.1",
+    "ovsx": "1.5.0",
     "rxjs": "7.8.2",
     "sinon": "21.1.2",
     "sinon-chai": "4.0.1",
