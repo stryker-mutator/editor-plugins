@@ -135,7 +135,7 @@
     "@vscode/test-cli": "0.0.16",
     "@vscode/test-electron": "2.5.2",
     "@vscode/vsce": "3.9.2",
-    "chai": "6.2.2",
+    "chai": "6.3.0",
     "chai-as-promised": "8.0.2",
     "glob": "13.0.6",
     "json-rpc-2.0": "1.8.1",
