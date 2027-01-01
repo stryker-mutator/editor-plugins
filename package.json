@@ -29,7 +29,7 @@
     "lerna": "9.0.7",
     "mocha": "11.8.2",
     "prettier": "3.8.5",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "typescript": "6.0.3",
     "typescript-eslint": "8.62.0"
   },
